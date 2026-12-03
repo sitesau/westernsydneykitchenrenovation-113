@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1076,
+  "structure": "umbrella",
+  "slug": "westernsydneykitchenrenovation-113",
+  "project": "kitchen-renovations-western-sydney-common-mistakes-7c81f7108564",
+  "parent_t1_ref": "westernsydneykitchenrenovation-156",
+  "node_role": "feeder",
+  "money_target": "westernsydneykitchenrenovation.com.au",
+  "primary_kw": "kitchen renovations western sydney common mistakes",
+  "intended_url": "https://sitesau.github.io/westernsydneykitchenrenovation-113/",
+  "tier": "T2",
+  "writeback_nonce": "91693d7b3ae4b46e",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/kitchen-renovations-western-sydney-timeline-ea43d2a187e6516c3fd/",
+      "anchor": "this kitchen renovations western sydney timeline guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
